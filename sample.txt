@@ -1,0 +1,3 @@
+Python is easy and Python is powerful.
+Python is popular for data science.
+Data science and Python go together.
